@@ -1,0 +1,41 @@
+{
+    "users": [
+        {"id": 1, "name": "Amit", "friends": [2, 3, 4, 5], "liked_pages": [101, 102]},
+        {"id": 2, "name": "Priya", "friends": [1, 6, 7, 8], "liked_pages": [102, 103]},
+        {"id": 3, "name": "Rahul", "friends": [1, 9, 10], "liked_pages": [101, 104]},
+        {"id": 4, "name": "Sara", "friends": [1, 5, 11], "liked_pages": [104]},
+        {"id": 5, "name": "Karan", "friends": [1, 4, 6, 12], "liked_pages": [101, 105]},
+        {"id": 6, "name": "Neha", "friends": [2, 5, 13], "liked_pages": [103]},
+        {"id": 7, "name": "Riya", "friends": [2, 8, 14], "liked_pages": [104, 105]},
+        {"id": 8, "name": "Arjun", "friends": [2, 7, 15], "liked_pages": [101]},
+        {"id": 9, "name": "Ananya", "friends": [3, 10, 16], "liked_pages": [102, 104]},
+        {"id": 10, "name": "Vikram", "friends": [3, 9, 17], "liked_pages": [103, 105]},
+        {"id": 11, "name": "Rohit", "friends": [4, 12, 18], "liked_pages": [101]},
+        {"id": 12, "name": "Simran", "friends": [5, 11, 19], "liked_pages": [102]},
+        {"id": 13, "name": "Meera", "friends": [6, 14, 20], "liked_pages": [103]},
+        {"id": 14, "name": "Kabir", "friends": [7, 13, 21], "liked_pages": [104]},
+        {"id": 15, "name": "Ishaan", "friends": [8, 16, 22], "liked_pages": [105]},
+        {"id": 16, "name": "Pooja", "friends": [9, 15, 23], "liked_pages": [101]},
+        {"id": 17, "name": "Dev", "friends": [10, 18, 24], "liked_pages": [102]},
+        {"id": 18, "name": "Aisha", "friends": [11, 17, 25], "liked_pages": [103]},
+        {"id": 19, "name": "Nikhil", "friends": [12, 20, 26], "liked_pages": [104]},
+        {"id": 20, "name": "Tanvi", "friends": [13, 19, 27], "liked_pages": [105]},
+        {"id": 21, "name": "Yash", "friends": [14, 22, 28], "liked_pages": [101]},
+        {"id": 22, "name": "Sneha", "friends": [15, 21, 29], "liked_pages": [102]},
+        {"id": 23, "name": "Aditya", "friends": [16, 24, 30], "liked_pages": [103]},
+        {"id": 24, "name": "Kriti", "friends": [17, 23, 1], "liked_pages": [104]},
+        {"id": 25, "name": "Varun", "friends": [18, 26, 2], "liked_pages": [105]},
+        {"id": 26, "name": "Ritu", "friends": [19, 25, 3], "liked_pages": [101]},
+        {"id": 27, "name": "Harsh", "friends": [20, 28, 4], "liked_pages": [102]},
+        {"id": 28, "name": "Divya", "friends": [21, 27, 5], "liked_pages": [103]},
+        {"id": 29, "name": "Sahil", "friends": [22, 30, 6], "liked_pages": [104]},
+        {"id": 30, "name": "Ankit", "friends": [23, 29, 7], "liked_pages": [105]}
+    ],
+    "pages": [
+        {"id": 101, "name": "Python Developers"},
+        {"id": 102, "name": "Data Science Enthusiasts"},
+        {"id": 103, "name": "AI & ML Community"},
+        {"id": 104, "name": "Web Development"},
+        {"id": 105, "name": "Cloud Computing"}
+    ]
+}
